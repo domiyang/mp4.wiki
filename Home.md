@@ -12,3 +12,9 @@ This is a simple webapp that can stream your videos and provide the responsive w
 mp4/mov
 
 #screenshots
+##mobile size
+![mp4_1](https://cloud.githubusercontent.com/assets/24486856/21071845/216b2c02-bee9-11e6-812c-93696b8f55a1.PNG)
+##tablet size
+![mp4_2](https://cloud.githubusercontent.com/assets/24486856/21071846/21949a7e-bee9-11e6-96f7-2529edb7d4ff.PNG)
+#desktop size
+![mp4_3](https://cloud.githubusercontent.com/assets/24486856/21071847/21bde8f2-bee9-11e6-8664-18a0361cf4a3.PNG)
