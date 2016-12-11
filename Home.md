@@ -13,8 +13,8 @@ mp4/mov
 
 #screenshots
 ##mobile size
-![mp4_1](https://cloud.githubusercontent.com/assets/24486856/21071845/216b2c02-bee9-11e6-812c-93696b8f55a1.PNG)
+![mp4_1](https://cloud.githubusercontent.com/assets/24486856/21079026/390c0c42-bfbf-11e6-929a-3e09606f3b71.PNG)
 ##tablet size
-![mp4_2](https://cloud.githubusercontent.com/assets/24486856/21071846/21949a7e-bee9-11e6-96f7-2529edb7d4ff.PNG)
+![mp4_2](https://cloud.githubusercontent.com/assets/24486856/21079027/390cf166-bfbf-11e6-8910-16d8aa46e4e2.PNG)
 #desktop size
-![mp4_3](https://cloud.githubusercontent.com/assets/24486856/21071847/21bde8f2-bee9-11e6-8664-18a0361cf4a3.PNG)
+![mp4_3](https://cloud.githubusercontent.com/assets/24486856/21079028/390fc738-bfbf-11e6-9673-6566e2c3fdb8.PNG)
